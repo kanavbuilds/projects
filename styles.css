@@ -1,7 +1,6 @@
 :root { --red: #f15b49; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, sans-serif; }
-a { color: inherit; }
 header, main, footer { width: min(1540px, calc(100% - 64px)); margin-inline: auto; }
 header { min-height: 112px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 header .name { font-size: 22px; font-weight: 850; letter-spacing: -.04em; text-decoration: none; }
