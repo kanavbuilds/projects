@@ -1,4 +1,4 @@
-:root { --ink: #f1f5f7; --paper: #12212a; --muted: #9aaab3; --line: #2b3b44; --red: #f15b49; }
+:root { --red: #f15b49; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, sans-serif; }
 a { color: inherit; }
